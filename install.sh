@@ -14,4 +14,4 @@ cp -rf .bashrc ~/
 cp -rf .vimrc ~/
 cp -rf .xinitrc ~/
 
-git clone https://github.com/Drauwood/nvim ~/.config/nvim
+#git clone https://github.com/Drauwood/nvim ~/.config/nvim
