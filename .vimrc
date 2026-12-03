@@ -30,19 +30,15 @@ set encoding=utf-8
 set incsearch
 set hlsearch
 
-" Удобная навигация по заголовочным файлам (.h / .c)
 set path+=include/**
 set path+=/usr/include/
 
-" Быстрая сборка через make по клавише F5
 nnoremap <F5> :make<CR>
 
-" Быстрый запуск скомпилированной программы по клавише F6
 nnoremap <F6> :!./main<CR>
 
-"Не в список плагинов
-"let g:airline_powerline_fonts = 1 "Включить поддержку Powerline шрифтов
-"let g:airline#extensions#keymap#enabled = 0 "Не показывать текущий маппинг
-"let g:airline_section_z = "\ue0a1:%l/%L Col:%c" "Кастомная графа положения курсора
-"let g:Powerline_symbols='unicode' "Поддержка unicode
-"let g:airline#extensions#xkblayout#enabled = 0 "Про это позже расскажу
+"let g:airline_powerline_fonts = 1
+"let g:airline#extensions#keymap#enabled = 0
+"let g:airline_section_z = "\ue0a1:%l/%L Col:%c"
+"let g:Powerline_symbols='unicode'
+"let g:airline#extensions#xkblayout#enabled = 0
