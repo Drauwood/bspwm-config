@@ -11,25 +11,21 @@ call plug#begin('~/.vim/bundle')
 
 call plug#end()
 
-" Включить подсветку синтаксиса
 syntax on
 
 " Включить определение типов файлов и автоотступы
 filetype plugin indent on
 
-" Нумерация строк
 set number
 set relativenumber
 
-" Настройки табуляции для Си (4 пробела)
 set tabstop=4
 set shiftwidth=4
 set softtabstop=4
-set expandtab     " Превращать табуляцию в пробелы (или закомментируйте, если нужен \t)
+set expandtab
 set textwidth=80
 set encoding=utf-8
 
-" Подсветка текущей строки и поиск
 "set cursorline
 set incsearch
 set hlsearch
